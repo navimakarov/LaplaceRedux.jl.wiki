@@ -25,7 +25,9 @@
 - What do you believe we should pay more attention to?
 
 ### Any Other Questions (5 min)
+- Notify SD of the upcoming meeting in 5 week (May 22 -- 26)
 - Discuss any additional items not covered by the above agenda.
+
 
 ### Summary Action Items
 - Reiterate possible afore-set action points to be done by the attendees, in who-what-when format
