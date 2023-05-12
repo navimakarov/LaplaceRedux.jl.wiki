@@ -27,11 +27,17 @@ To meet in person, everyone should seek to book rooms, at the library and elsewh
 - Assign tasks to team members for the next sprint.
 - Set goals and priorities for the next sprint.
 
-Andrei & Severin work on multi-dimensional arrays.
-Ivan works further on the multi-class issue.
+#### *Core* Issues
+Andrei & Severin work on refactoring Jacobians and Gradients as multi-dimensional arrays (#3).
+Ivan works further on multi-class support (#1).
+Mark & Adelina continue to work on auto-differentiability of `predict` (#2).
 
-Of the possible other issues:
+#### Other Issues
 GGN hinges on multi-dimensional arrays, Ivan will research this after fixing multi-label classification.
-Subnet laplace (last-layer laplace) does not hinge on the other issues, assigned Mark and Adelina (after autodifferentiation)
+Subnet Laplace (including last-layer Laplace) does not hinge on the other issues, assigned to Mark and Adelina (after autodifferentiation)
 Block-diagonal approximations also not hinge on the other issues, yet are much harder to grasp than Subnet laplace, not assigned.
 
+### Meta:
+
+Is this format of retrospective good enough?
+TODO See the tabular format of SEM
