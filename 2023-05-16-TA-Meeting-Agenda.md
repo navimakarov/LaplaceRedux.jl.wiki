@@ -5,8 +5,15 @@
 - Date: Tue May 16
 - Time: 13:15
 - Attendees:
-  - Team 11D
+  - Team 11D:
+    - Mark Ardman
+    - Severin Bratus
+    - Adelina Cazacu
+    - Andrei Ionescu
+    - Ivan Makarov
   - Sven van der Voort
+- Chair: Mark Ardman
+- Notetaker: Severin Bratus
 
 ## Agenda 
 
