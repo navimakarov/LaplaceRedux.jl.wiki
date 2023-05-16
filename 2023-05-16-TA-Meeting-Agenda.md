@@ -18,7 +18,7 @@
     - Are there any obstacles in your way?
 
 ### Discussion Points
-- Ambiguity of "Design", "Requirements" and "Problem Analysis"
+- Ambiguity of content requirements for "Design", "Requirements" and "Problem Analysis"
  sections in the report
 
 ### Any Other Questions
