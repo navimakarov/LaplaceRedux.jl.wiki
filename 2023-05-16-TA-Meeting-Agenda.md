@@ -20,6 +20,7 @@
 ### Discussion Points
 - Ambiguity of content requirements for "Design", "Requirements" and "Problem Analysis"
  sections in the report
+- Sprint retrospective format (tabular, list, etc.)
 
 ### Any Other Questions
 - Discuss any additional items not covered by the above agenda.
