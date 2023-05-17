@@ -1,9 +1,9 @@
 # Meeting Agenda 
 
 ## Context
-- Location: EEMCS
-- Date: Tue May 16
-- Time: 13:15
+- Location: online
+- Date: Tue May 17
+- Time: 12:00
 - Attendees:
   - Team 11D:
     - Mark Ardman
@@ -11,7 +11,7 @@
     - Adelina Cazacu
     - Andrei Ionescu
     - Ivan Makarov
-  - Sven van der Voort
+  - Patrick Altmeyer (client)
 - Chair: Mark Ardman
 - Notetaker: Severin Bratus
 
@@ -32,8 +32,5 @@
 
 ### Any Other Questions
 - Discuss any additional items not covered by the above agenda.
-
-### Summary Action Items
-- Reiterate possible afore-set action points to be done by the attendees, in who-what-when format
 
 ### Closure
