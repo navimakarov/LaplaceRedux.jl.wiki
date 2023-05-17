@@ -1,9 +1,9 @@
 # Meeting Agenda 
 
 ## Context
-- Location: online
-- Date: Tue May 17
-- Time: 12:00
+- Location: _ online / EEMCS / Drebbelweg
+- Date: _
+- Time: _
 - Attendees:
   - Team 11D:
     - Mark Ardman
@@ -12,8 +12,10 @@
     - Andrei Ionescu
     - Ivan Makarov
   - Patrick Altmeyer (client)
-- Chair: Mark Ardman
-- Notetaker: Severin Bratus
+  - Sebastijan Dumancic (coach)
+  - Sven van der Voort (teaching assistant)
+- Chair: _
+- Notetaker: _
 
 ## Agenda 
 
@@ -25,10 +27,8 @@
     - Are there any obstacles in your way?
 
 ### Discussion Points
-- Difference between Fisher and Empirical Fisher
-- Usage of a (smaller) Hessian in the computation of the GGN
-- Mini-batching and their interaction with the jacobian function
-- Interfacing to `MLJ.jl`, structural changes
+- _
+- _
 
 ### Any Other Questions
 - Discuss any additional items not covered by the above agenda.
