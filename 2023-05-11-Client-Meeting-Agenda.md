@@ -5,7 +5,12 @@
 - Date: Thu May 11
 - Time: 11:30
 - Attendees:
-  - Team 11D
+  - Team 11D:
+    - Mark Ardman
+    - Severin Bratus
+    - Adelina Cazacu
+    - Andrei Ionescu
+    - Ivan Makarov
   - Patrick Altmeyer
 - Estimated duration: 45-60 min
 
