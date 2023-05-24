@@ -5,7 +5,12 @@
 - Date: Fri May 12
 - Time: 13:00
 - Attendees:
-  - Team 11D
+  - Team 11D:
+    - Mark Ardman
+    - Severin Bratus
+    - Adelina Cazacu
+    - Andrei Ionescu
+    - Ivan Makarov
   - Sebastijan Dumančić, Team 11D TU Delft Coach
 - Estimated duration: 30 min, possibly longer dep. on feedback
 
