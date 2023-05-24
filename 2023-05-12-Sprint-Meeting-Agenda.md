@@ -5,7 +5,12 @@
 - Date: Fri May 13
 - Time: 14:00
 - Attendees:
-  - Team 11D
+  - Team 11D:
+    - Mark Ardman
+    - Severin Bratus
+    - Adelina Cazacu
+    - Andrei Ionescu
+    - Ivan Makarov
 
 ## Agenda 
 
