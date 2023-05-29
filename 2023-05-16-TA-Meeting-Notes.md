@@ -55,7 +55,7 @@ We are doing great so far, however we should come up with additional requirement
 
 Propose some original features (most probably referencing the original Laplace Redux paper).
 
-IO: We already have some could-haves like this. 
+IA: We already have some could-haves like this. 
 IM: Extra features come up unpredictably. For instance last sprints issue (discovering the bug) actually results in 3:
 - Verifying incorrectness of multi-class support.
 - Finding the faulty function
@@ -64,7 +64,7 @@ IM: Extra features come up unpredictably. For instance last sprints issue (disco
 
 Sven says these additions do not of course need to come up right away
 
-IO asks a question: seems odd to describe design without yet having done the due-diligence research design opportunities not yet explored.
+IA asks a question: seems odd to describe design without yet having done the due-diligence research design opportunities not yet explored.
 
 SV: Only the final report will be evaluated.
 
