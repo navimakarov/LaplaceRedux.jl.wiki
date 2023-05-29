@@ -7,7 +7,13 @@ The notes are based on the corresponding agenda.
 - Date: Tue May 02
 - Time: 13:15
 - Attendees:
-  - Team 11D
+  - Team 11D:
+    - Mark Ardman
+    - Severin Bratus
+    - Adelina Cazacu
+    - Andrei Ionescu
+    - Ivan Makarov
+
   - Sven van der Voort
 
 ## Agenda 
