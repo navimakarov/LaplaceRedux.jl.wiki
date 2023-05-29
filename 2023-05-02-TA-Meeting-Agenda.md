@@ -1,6 +1,4 @@
-# Meeting Notes
-
-The notes are based on the corresponding agenda. 
+# Meeting Agenda
 
 ## Context
 - Location: EEMCS
