@@ -24,7 +24,7 @@ SB & IM worked on multi-class support.
 IM focused on the practical part, delved into debugging.
 SB focused on the theoretical part -- no MR or deliverable, but plenty of papers (in a Drive zip and links)
 
-MA & IO: Worked design section of the report
+MA & IA: Worked design section of the report
 
 MA & AC:
 Worked on Autodifferentiation, localized and understood the root of the issue.
