@@ -1,7 +1,7 @@
 # Sprint Meeting Agenda & Retrospective
 
 ## Context
-- Location: Online
+- Location: Online / Echo
 - Date: Mon May 29
 - Time: 17:00
 - Attendees:
@@ -39,15 +39,15 @@ Timetracking is not (easily) applicable in our case, as since we are unfamiliar 
 Better tests with stronger assertions.
 - Multi-class support
 - Refactor batching tests
-- assigned Adelina
+- Assigned to AC
 
-Block-diagonal Hessian [last must-have]
+Block-diagonal Hessian [last must-have], assigned to 3 people, since in our estimation it must be rather involved. Assigned to:
 - IM
 - SB
 - AI
 
-MLJ support via FluxMLJ [last should-have]
-- MA
+MLJ support via FluxMLJ [last should-have], assigned to 1 person, since Patrick said it should be straightforward via FluxMLJ, and has provided us with references to do so.
+- Assigned to MA
 
 ### 5. Any Other Questions
 - Discuss any additional items not covered by the above agenda.
