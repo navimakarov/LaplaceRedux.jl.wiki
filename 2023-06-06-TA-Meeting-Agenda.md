@@ -10,7 +10,7 @@
     - Severin Bratus
     - Adelina Cazacu
     - Andrei Ionescu
-    - Ivan Makarov
+    - Ivan Makarov (online)
   - Sven van der Voort
 - Chair: Andrei Ionescu
 - Notetaker: Adelina Cazacu
