@@ -1,7 +1,7 @@
 # Meeting Agenda
 
 ## Date:
-Friday, 26th of June 2023
+Friday, 26th of May 2023
 
 ## Time:
 12:00
