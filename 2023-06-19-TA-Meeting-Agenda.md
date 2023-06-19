@@ -2,7 +2,7 @@
 
 ## Context
 - Location: EEMCS / Drebbelweg
-- Date: Mon Jun 19
+- Date: Mon Jun 20
 - Time: 13:15
 - Attendees:
   - Team 11D:
