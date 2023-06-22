@@ -24,13 +24,13 @@
     - What are you planning to do next, until the next meeting / next week?
     - Are there any obstacles in your way?
 - Outline:
-  - KFAC
+  - KFAC, 5 min
     - Limitations & scope: only multi-class classification, exact Fisher -- gradients computed as many times as there are output classes.
-  - The test suite cf laplace-torch
+  - The test suite cf laplace-torch, 5 min
     - Limitations & scope: regression & multi-class, no binary. For all otherwise possible combinations: GGN, EFisher. KFAC included as well.
-  - The pipeline
+  - The pipeline, 5 min
     - Technical details, Andrei
-  - MLJ support
+  - MLJ support, 5 min
     - Mark
 
 ### Other Discussion Points
