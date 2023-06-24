@@ -11,6 +11,7 @@
     - Adelina Cazacu
     - Andrei Ionescu
     - Ivan Makarov
+- Scrum-master: Severin Bratus
 
 ## Retrospective
 
