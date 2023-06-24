@@ -6,6 +6,7 @@
 - Time: 17:00
 - Attendees:
   - Team 11D
+- Scrum-master: Severin Bratus
 
 ## Agenda 
 
